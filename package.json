@@ -1,0 +1,50 @@
+{
+  "name": "pastehere-crypto",
+  "version": "0.1.0",
+  "description": "End-to-end encryption primitives from pastehere: AES-256-GCM, X25519 key wrapping, and CPace PAKE — for the browser and any WebCrypto runtime.",
+  "type": "module",
+  "license": "MIT",
+  "author": "sunkuu7-s",
+  "homepage": "https://pastehere.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunkuu7-s/pastehere-crypto.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sunkuu7-s/pastehere-crypto/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "keywords": [
+    "encryption",
+    "e2ee",
+    "webcrypto",
+    "aes-gcm",
+    "x25519",
+    "cpace",
+    "pake",
+    "ristretto255"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "prepublishOnly": "bun run build"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.2.0",
+    "@noble/hashes": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.0",
+    "typescript": "^6.0.3"
+  }
+}
